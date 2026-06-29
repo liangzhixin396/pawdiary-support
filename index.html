@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>遛狗日记 PawDiary · 支持中心</title>
+<style>
+  :root{
+    --cream:#FFF8F0; --orange:#FF9F5A; --green:#8DD3A0;
+    --ink:#4A4036; --muted:#8C8175; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;
+    background:linear-gradient(160deg,#FFF8F0 0%,#FFF1E4 100%);
+    color:var(--ink); line-height:1.7; -webkit-font-smoothing:antialiased;
+    min-height:100vh; padding:0 20px;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:56px 0 80px}
+  header{text-align:center; margin-bottom:44px}
+  .logo{font-size:54px; line-height:1}
+  h1{font-size:28px; margin:14px 0 6px; letter-spacing:.5px}
+  .tag{color:var(--muted); font-size:15px}
+  .card{
+    background:var(--card); border-radius:20px; padding:28px 26px;
+    margin-bottom:20px; box-shadow:0 8px 30px rgba(255,159,90,.08);
+    border:1px solid rgba(255,159,90,.12);
+  }
+  h2{font-size:19px; margin-bottom:14px; display:flex; align-items:center; gap:8px}
+  h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+  p{color:var(--ink); font-size:15.5px; margin-bottom:10px}
+  .muted{color:var(--muted)}
+  a.btn{
+    display:inline-block; background:var(--orange); color:#fff; text-decoration:none;
+    padding:12px 24px; border-radius:999px; font-weight:600; font-size:15px;
+    margin-top:6px; transition:.2s;
+  }
+  a.btn:hover{filter:brightness(1.05); transform:translateY(-1px)}
+  a.mail{color:#E07B2E; font-weight:600; text-decoration:none}
+  .faq-q{font-weight:600; margin:16px 0 4px}
+  .faq-q:first-child{margin-top:0}
+  ul{margin:6px 0 6px 20px}
+  li{margin-bottom:6px; font-size:15px}
+  footer{text-align:center; color:var(--muted); font-size:13px; margin-top:40px}
+  .paw{opacity:.5}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🐾</div>
+      <h1>遛狗日记 PawDiary</h1>
+      <div class="tag">支持中心 · Support Center</div>
+    </header>
+
+    <div class="card">
+      <h2><span class="dot"></span>联系我们 / Contact</h2>
+      <p>使用中遇到任何问题、建议或反馈，欢迎随时邮件联系，我们会尽快回复（通常 1–2 个工作日内）。</p>
+      <p class="muted">If you have any questions or feedback, feel free to email us. We usually reply within 1–2 business days.</p>
+      <a class="btn" href="mailto:lzx252189@gmail.com">📮 发送邮件 / Email Us</a>
+      <p style="margin-top:12px">邮箱 / Email：<a class="mail" href="mailto:lzx252189@gmail.com">lzx252189@gmail.com</a></p>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>常见问题 / FAQ</h2>
+
+      <div class="faq-q">Q：遛狗时为什么需要定位权限？</div>
+      <p class="muted">App 通过定位记录遛狗路线、距离和配速。位置信息仅保存在你的设备上，用于生成轨迹，不会上传或分享给第三方。</p>
+
+      <div class="faq-q">Q：可以记录多只狗狗吗？</div>
+      <p class="muted">可以。在「我的狗狗」中为每只狗建立独立档案，分别记录散步、健康与成就。</p>
+
+      <div class="faq-q">Q：我的遛狗数据会丢失吗？</div>
+      <p class="muted">数据默认保存在本机。建议在系统设置中开启 iCloud 备份，以便更换设备时恢复。</p>
+
+      <div class="faq-q">Q：桌面小组件不更新怎么办？</div>
+      <p class="muted">请确认已允许 App 后台刷新（设置 → 通用 → 后台 App 刷新），并尝试重新添加小组件。</p>
+
+      <div class="faq-q">Q：如何删除我的数据？</div>
+      <p class="muted">在 App 内可删除任意遛狗记录或狗狗档案；卸载 App 将清除本机全部数据。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>相关链接 / Links</h2>
+      <ul>
+        <li><a class="mail" href="./privacy.html">隐私政策 / Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      <span class="paw">🐾</span><br/>
+      © 2026 遛狗日记 PawDiary. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
